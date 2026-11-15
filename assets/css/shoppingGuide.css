@@ -1,0 +1,71 @@
+@charset "utf-8";
+/* =======================
+Shopping Guide
+======================= */
+.shoppingGuide__frame {
+    margin: 0 auto;
+
+    width: 245px;
+    
+    line-height: 1.8;
+}
+
+.shoppingGuide__item__ttl {
+    margin-top: 40px;
+
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+.shoppingGuide__item--01__ttl {
+    margin-top: 0px;
+}
+
+.shoppingGuide__item__txt {
+    margin-top: 10px;
+}
+
+.shoppingGuide__item--01__txt--02 {
+    display: block;
+    width: fit-content;
+
+    margin: 10px auto 0px;
+}
+
+.shoppingGuide__purchase {
+    display: inline-block;
+    width: fit-content;
+    height: fit-content;
+    padding: 0 7px;
+    margin: 0 3px;
+
+    border: solid 1px var(--black-txt, #78556D);
+    
+    transform: translateY(-2px);
+}
+
+.shoppingGuide__frame {
+    margin-bottom: 60px;
+}
+
+
+/* 800px */
+@media screen and (min-width: 800px) {
+    .shoppingGuide__frame {
+        width: 380px;
+        line-height: 1.9;
+    }
+
+    .shoppingGuide__item__ttl {
+        margin-top: 60px;
+        font-size: 2.2rem;
+    }
+
+    .shoppingGuide__item--01__ttl {
+        margin-top: 0px;
+    }
+
+    .shoppingGuide__frame {
+        margin-bottom: 70px;
+    }
+}

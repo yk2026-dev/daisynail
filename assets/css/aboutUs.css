@@ -1,0 +1,238 @@
+@charset "utf-8";
+/* =======================
+About Us
+======================= */
+.container {
+    background-color: var(--pink-bg, #F9F4F7);
+}
+
+.about__mainVisual {
+    display: block;
+    margin: 0 auto;
+
+    width: 58.5%;
+    aspect-ratio: 41/50;
+    object-fit: cover;
+
+    transform: translateY(-50px);
+    opacity: 0;
+    transition: 2s;
+}
+
+.about__mainVisual.on {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.about__lead {
+    margin-top: 30px;
+    
+    line-height: 2.2;
+    text-align: center;
+}
+
+.about__lead--01,
+.about__lead--02,
+.about__lead--03 {
+    transform: translateY(40px);
+    opacity: 0;
+    transition: 1.5s;
+}
+
+.about__lead--01.on,
+.about__lead--02.on,
+.about__lead--03.on {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.about__images__frame {
+    margin-top: 40px;
+    padding-bottom: 80px;
+
+    width: 100%;
+    height: fit-content;
+}
+
+.about__images__item--01__frame {
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+}
+
+.about__images__item--01 {
+    width: 45.3%;
+    aspect-ratio: 50/73;
+
+    margin-left: 14.7%;
+    z-index: 10;
+
+    background-image: url(../images/about01.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    transform: translateY(60px);
+    opacity: 0;
+    transition: 2s;
+}
+
+.about__images__item--01.on {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.about__images__item--01__txt {
+    position: absolute;
+    left: 35%;
+
+    width: 55%;
+    aspect-ratio: 1/1;
+    
+    background-image: url(../images/about_text_circle.svg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    opacity: 0;
+    transform: rotate(-180deg);
+}
+
+.about__images__item--01__txt.on {
+    transform: rotate(0);
+    opacity: 1;
+
+    animation: about__images__item--01__txt__animation 3s;
+}
+
+@keyframes about__images__item--01__txt__animation {
+    0% { opacity: 0;transform: rotate(-180deg);}
+    40% { transform: rotate(-180deg);}
+    50% { opacity: 0;}
+    100% { opacity: 1;transform: rotate(0);}
+}
+
+.about__images__item--0203__frame {
+    width: 100%;
+    height: fit-content;
+
+    position: relative;
+}
+
+.about__images__item--02 {
+    margin-top: 7%;
+    margin-left: 33.3%;
+
+    position: relative;
+    z-index: 10;
+    
+    width: 53.5%;
+    aspect-ratio: 20/9;
+    
+    background-image: url(../images/item31.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    transform: translateY(60px);
+    opacity: 0;
+    transition: 2s;
+}
+
+.about__images__item--02.on {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.about__images__item--03__frame {
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    align-items: center;
+}
+
+.about__images__item--03 {
+    margin-top: -5%;
+    margin-left: 12.2%;
+
+    width: 33.3%;
+    aspect-ratio: 1/1;
+    
+    background-image: url(../images/about03.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    transform: translateY(40px);
+    opacity: 0;
+    transition: 2s;
+}
+
+.about__images__item--03.on {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+
+.about__images__item--03__txt {
+    margin-left: 10%;
+
+    width: 25.9%;
+    aspect-ratio: 100/63;
+
+    background-image: url(../images/about_text.svg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    transform: translateY(40px);
+    opacity: 0;
+    transition: 1.5s;
+}
+
+.about__images__item--03__txt.on {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* 800px */
+@media screen and (min-width: 800px) {
+    .about__mainVisual {
+        width: 28.6%;
+        transform: translateY(-30px);
+    }
+
+    .about__images__item--01 {
+        width: 22%;
+        margin-left: 31%;
+    }
+
+    .about__images__item--01__txt {
+        width: 28%;
+        left: 40%;
+    }
+
+    .about__images__item--02 {
+        width: 23%;
+        margin-top: 4%;
+        margin-left: 43%;
+    }
+
+    .about__images__item--03 {
+        margin-top: -3%;
+        margin-left: 30%;
+
+        width: 18%;
+    }
+
+    .about__images__item--03__txt {
+        margin-left: 4%;
+
+        width: 12%;
+    }
+}

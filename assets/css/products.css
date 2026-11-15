@@ -1,0 +1,126 @@
+@charset "utf-8";
+/* =======================
+Products
+======================= */
+.products__images__x2__frame {
+    width: 100%;
+    height: auto;
+
+    padding: 0px 17%;
+    margin-bottom: 2.5%;
+    display: flex;
+    justify-content: center;
+    gap: 0px 3.7%;
+}
+
+.products__images__x2__frame:last-of-type {
+    margin-bottom: 0px;
+}
+
+.products__frame--pc {
+    display: none;
+}
+
+/* 800px */
+@media screen and (min-width: 800px) {
+    .products__frame--sp {
+        display: none;
+    }
+
+    .products__frame--pc {
+        display: block;
+    }
+
+    .products__images__x3__frame {
+        width: 100%;
+        height: auto;
+
+        padding: 0px 20%;
+        margin-bottom: 2.2%;
+        display: flex;
+        justify-content: center;
+        gap: 0px 3.7%;
+    }
+
+    .products__images__x3__frame:last-of-type {
+        margin-bottom: 0px;
+    }
+}
+
+/* 1200px */
+@media screen and (min-width: 1400px) {
+        .products__images__x3__frame {
+            padding: 0px 30%;
+            margin-bottom: 1.5%;
+            display: flex;
+            justify-content: center;
+            gap: 0px 3.7%;
+        }
+
+        .products__images__x3__frame:last-of-type {
+            margin-bottom: 0px;
+        }
+}
+
+/* =======================
+Pagination
+======================= */
+.products__pagination {
+    padding: 50px 0px 90px;
+    display: flex;
+    justify-content: center;
+    gap: 0px 3.7%;
+
+    font-size: 2rem;
+}
+
+.products__pagination__here {
+    position: relative;
+}
+
+.products__pagination__here::after {
+    content: "・";
+
+    position: absolute;
+    top: -70%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* 800px */
+@media screen and (min-width: 800px) {
+    .products__pagination {
+        padding-top: 60px;
+    }
+}
+
+/* =======================
+Animation
+======================= */
+.products__img {
+    opacity: 0;
+}
+
+@keyframes products__animation {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+}
+
+.products__img--01.on,
+.products__img--02.on,
+.products__img--03.on,
+.products__img--04.on,
+.products__img--05.on,
+.products__img--06.on,
+.products__img--07.on,
+.products__img--08.on,
+.products__img--09.on,
+.products__img--10.on {
+    animation: products__animation 0.6s;
+    opacity: 1;
+}
+
+.products__img:hover {
+    opacity: 0.6;
+    transition: 0.3s;
+}

@@ -1,0 +1,249 @@
+@charset "utf-8";
+/* =======================
+Salon
+======================= */
+.salon__salonName {
+    font-size: 2.2rem;
+
+    text-align: center;
+}
+
+.salon__slider {
+    margin: 20px auto 0px; 
+
+    width: 58.5%;
+}
+
+.salon__slider__item {
+    width: 100%;
+    aspect-ratio: 5/6;
+    
+    background-position: center;
+    background-size: cover;
+}
+
+.salon__slider__item--01 {
+    background-image: url(../images/salon01.jpg);
+}
+
+.salon__slider__item--02 {
+    background-image: url(../images/salon02.jpg);
+}
+
+.salon__slider__item--03 {
+    background-image: url(../images/salon03.jpg);
+}
+
+.salon__slider__item--04 {
+    background-image: url(../images/salon04.jpg);
+}
+
+/* 800px */
+@media screen and (min-width: 800px) {
+    .salon__salonName {
+        font-size: 2.6rem;
+    }
+
+    .salon__slider {
+        margin-top: 30px;
+        width: 40%;
+    }
+}
+
+/* 1300px */
+@media screen and (min-width: 1300px) {
+    .salon__slider {
+        width: 25%;
+    }
+}
+
+/* =======================
+Slider dots customization
+======================= */
+.dots__custom {
+    margin-top: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.dots__custom li {
+    margin: 0 6%;
+    
+    width: 20px;
+    height: 20px;
+    
+    opacity: 0.7;
+    background-color: transparent;
+    background-image: url(../images/slider_dot.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+    cursor: pointer;
+    
+    transition: 0.2s;
+}
+
+.dots__custom li:hover,
+.dots__custom li.slick-active {
+    border-radius: 0;
+    background-image: url(../images/slider_star.png);
+    transition: 0.2s;
+}
+
+.dots__custom li button {
+    display: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    outline: none;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+}
+
+/* =======================
+Slider arrows customization
+======================= */
+.salon__mainVisual {
+    position: relative;
+}
+
+.arrow__frame {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0% 60%;
+
+    position: absolute;
+    top: 50%;
+    transform: translateY(-80%);
+}
+
+.arrow--prev,
+.arrow--next {
+    display: block;
+    width: 50px;
+    height: 50px;
+
+    position:relative;
+
+    transition: all .3s ease;
+
+    cursor: pointer;
+}
+
+.arrow--prev {
+    margin-right: 20px;
+    transform: rotate(180deg);
+}
+
+.arrow--prev::before,
+.arrow--next::before{
+    content: "";
+
+    margin:auto;
+    
+    width:40%;
+    aspect-ratio: 1/1;
+    
+    border-right: 1px solid var(--black-txt, #78556D);
+    border-top: 1px solid var(--black-txt, #78556D);
+
+    position:absolute;
+    top:0;
+    bottom:0;
+    left:0;
+    right:0;
+    transform:rotate(45deg);
+}
+
+/* 800px */
+@media screen and (min-width: 800px) {
+    .arrow__frame {
+        gap: 0% 50%;
+    }
+}
+
+/* 1300px */
+@media screen and (min-width: 1300px) {
+    .arrow__frame {
+        gap: 0% 30%;
+    }
+
+    .arrow--prev,
+    .arrow--next {
+        display: block;
+        width: 70px;
+        height: 70px;
+    }
+}
+
+/* =======================
+Salon information
+======================= */
+.salon__images__frame {
+    margin-top: 60px;
+
+    display: flex;
+}
+
+.salon__information {
+    margin: 40px auto 0px;
+
+    width: fit-content;
+
+    line-height: 1.8;
+}
+
+.salon__closed, .salon__payment {
+    margin-top: 15px;
+}
+
+.salon__address__txt {
+    margin: 50px auto 0px;
+
+    width: fit-content;
+
+    line-height: 1.8;
+}
+
+.salon__map {
+    margin: 20px auto 40px;
+
+    width: 100%;
+    aspect-ratio: 5/3;
+}
+
+/* 800px */
+@media screen and (min-width: 800px) {
+    .salon__images__frame {
+        margin: 70px auto 0;
+        width: fit-content
+    }
+
+    .salon__images__img {
+        width: 200px;
+        height: auto;
+    }
+
+    .salon__information {
+        line-height: 1.9;
+    }
+
+    .salon__address__txt {
+        margin-top: 60px;
+        line-height: 2;
+    }
+
+    .salon__map {
+        display: block;
+        margin: 20px auto 60px;
+        width: 47%;
+        aspect-ratio: 5/3;
+    }
+}
