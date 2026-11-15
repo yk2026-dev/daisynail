@@ -1,0 +1,63 @@
+@charset "utf-8";
+/* =======================
+Notation
+======================= */
+.main {
+    font-family: "Zen Kaku Gothic New";
+    font-size: 1.3rem;
+    line-height: 1.7;
+}
+
+.pageTitle {
+    font-size: 2.6rem;
+    
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.notation__frame {
+    margin: 0 auto 60px;
+    width: 72.1%;
+}
+
+.notation__item__ttl {
+    margin-top: 15px;
+
+    font-size: 1.5rem;
+}
+
+.notation__item__ttl:first-of-type {
+    margin-top: 0px;
+}
+
+.notation__item__txt {
+    margin-top: 5px;
+}
+
+.notation__item__txt__sub {
+    font-size: 1.2rem;
+}
+
+/*900px */
+@media screen and (min-width: 900px) {
+    .main {
+        font-family: "Zen Kaku Gothic New";
+        font-size: 1.4rem;
+        line-height: 1.8;
+    }
+
+    .notation__frame {
+        margin-bottom: 70px;
+        width: 32.5%;
+    }
+
+    .notation__item__ttl {
+        margin-top: 20px;
+
+        font-size: 1.6rem;
+    }
+
+    .notation__item__ttl:first-of-type {
+        margin-top: 0px;
+    }
+}
