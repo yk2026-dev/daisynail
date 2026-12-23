@@ -21,6 +21,8 @@
 * 修正・ブラッシュアップ：1週間
 
 ## 使用技術
-<img height="50" width="50" src="https://cdn.simpleicons.org/html5" />
-<img height="50" width="50" src="https://cdn.simpleicons.org/css" />
-<img height="50" width="50" src="https://cdn.simpleicons.org/javascript" />
+<p>
+  <img height="50" width="50" src="https://cdn.simpleicons.org/html5">
+  <img height="50" width="50" src="https://cdn.simpleicons.org/css" />
+  <img height="50" width="50" src="https://cdn.simpleicons.org/javascript" />
+</p>
